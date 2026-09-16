@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/settings.json
+
+# Big log from full runs (keep the CSVs and PNGs so groupmates can see results)
+results/full_run.log

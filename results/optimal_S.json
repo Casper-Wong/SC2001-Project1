@@ -1,0 +1,26 @@
+{
+  "recommended_S": 14,
+  "recommended_S_by_comparisons": 1,
+  "per_size": [
+    {
+      "n": 1000,
+      "S_fewest_comparisons": 1,
+      "S_fastest_cpu": 8
+    },
+    {
+      "n": 10000,
+      "S_fewest_comparisons": 3,
+      "S_fastest_cpu": 14
+    },
+    {
+      "n": 100000,
+      "S_fewest_comparisons": 1,
+      "S_fastest_cpu": 14
+    },
+    {
+      "n": 1000000,
+      "S_fewest_comparisons": 3,
+      "S_fastest_cpu": 28
+    }
+  ]
+}

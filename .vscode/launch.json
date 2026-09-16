@@ -1,0 +1,76 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Verify algorithms",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/experiments.py",
+            "args": ["verify"],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "(c)(i)  fixed S, vary n",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/experiments.py",
+            "args": ["c1"],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "(c)(ii) fixed n, vary S",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/experiments.py",
+            "args": ["c2"],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "(c)(iii) optimal S",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/experiments.py",
+            "args": ["c3"],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "(d) hybrid vs merge sort (10 million)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/experiments.py",
+            "args": ["d"],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Run ALL experiments",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/experiments.py",
+            "args": ["all"],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Run ALL experiments (quick)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/experiments.py",
+            "args": ["all", "--quick"],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Unit tests",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/test_sorting.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
